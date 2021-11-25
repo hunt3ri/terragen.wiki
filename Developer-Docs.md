@@ -15,7 +15,7 @@ A new release created as follows:
 ### Test release
 A test release can be built as follows
 ```
-bumpversion --current-version 0.1.0 minor setup.py providers/__init__.py
+bumpversion --current-version 0.1.0 minor setup.py terragen/__init__.py
 python setup.py develop  # Build locally and test
 # Optionally release to test pypi
 python -m build
