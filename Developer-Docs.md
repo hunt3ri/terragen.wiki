@@ -16,6 +16,18 @@ A new release created as follows:
 A test release can be built as follows
 ```
 bumpversion --current-version 0.1.0 minor setup.py terragen/__init__.py
+
+## Documentation
+
+```
+## Commands
+Useful commands for mkdocs
+* `mkdocs new [dir-name]` - Create a new project.
+* `mkdocs serve` - Start the live-reloading docs server.
+* `mkdocs build` - Build the documentation site.
+* `mkdocs -h` - Print help message and exit.
+
+```
 python setup.py develop  # Build locally and test
 # Optionally release to test pypi
 python -m build
