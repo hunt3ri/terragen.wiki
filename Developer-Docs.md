@@ -4,6 +4,11 @@ To hack on the project pip install the dev dependencies:
 pip install -r requirements_dev.txt
 ```
 
+You may need to set the Python path to set the root module, [as explained on Stackoverflow here](https://stackoverflow.com/a/65164141/620362)
+```
+export PYTHONPATH=$PYTHONPATH:/tools/terraform/utils/terragen
+```
+
 ## Linting / Formatting
 
 Linting: `flake8`
